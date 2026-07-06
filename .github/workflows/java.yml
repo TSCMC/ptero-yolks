@@ -26,19 +26,20 @@ jobs:
       fail-fast: false
       matrix:
         tag:
-          # - 8
-#          - 8j9
-          # - 11
-#          - 11j9
-          # - 16
-#          - 16j9
-          # - 17
+          - 8
+          # - 8j9
+          - 11
+          # - 11j9
+          - 16
+          # - 16j9
+          - 17
           # - 19
           - 21
           # - 22
           # - 23
           # - 24
-          # - 25
+          - 25
+          - 26
     permissions:
       contents: read
       packages: write
