@@ -1,0 +1,7 @@
+{
+    "paper": "https://raw.githubusercontent.com/pterodactyl/panel/1.0-develop/database/Seeders/eggs/minecraft/egg-paper.json",
+    "vanilla": "https://raw.githubusercontent.com/pterodactyl/panel/1.0-develop/database/Seeders/eggs/minecraft/egg-vanilla-minecraft.json",
+    "forge": "https://raw.githubusercontent.com/pterodactyl/panel/1.0-develop/database/Seeders/eggs/minecraft/egg-forge-minecraft.json",
+    "neoforge": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/neoforge/egg-pterodactyl-neo-forge.json",
+    "fabric": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/fabric/egg-pterodactyl-fabric.json"
+}
