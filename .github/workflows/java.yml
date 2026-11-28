@@ -12,6 +12,7 @@ name: build java
 on:
   workflow_dispatch:
   schedule:
+    # weekly rebuild (Mondays 00:00 UTC) to pick up upstream base image and package updates
     - cron: "0 0 * * 1"
   push:
     branches:
@@ -59,6 +60,9 @@ jobs:
           context: ./java
           file: ./java/${{ matrix.tag }}/Dockerfile
           platforms: linux/amd64
+          # always pull the latest base image and skip layer cache so rebuilds pick up updates
+          pull: true
+          no-cache: true
           push: true
           tags: |
             ghcr.io/tscmc/ptero-yolks:java_${{ matrix.tag }}

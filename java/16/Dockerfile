@@ -4,7 +4,7 @@ FROM        --platform=$TARGETOS/$TARGETARCH ghcr.io/pterodactyl/yolks:java_16
 USER root
 
 # install jemalloc
-RUN apt install -y libjemalloc2
+RUN apt-get update -y && apt-get install -y libjemalloc2 && rm -rf /var/lib/apt/lists/*
 
 # tell java to use jemalloc
 ENV LD_PRELOAD=/usr/lib/x86_64-linux-gnu/libjemalloc.so.2
